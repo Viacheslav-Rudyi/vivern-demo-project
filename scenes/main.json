@@ -1,0 +1,27 @@
+{
+  "14": {
+    "scene": {
+      "text": "text"
+    },
+    "id": {
+      "id": 14
+    },
+    "next": {
+      "next": null
+    },
+    "type": {
+      "text": "switch scene"
+    }
+  },
+  "0": {
+    "type": {
+      "text": "root"
+    },
+    "id": {
+      "id": 0
+    },
+    "next": {
+      "next": 14
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Introduction to ViVerN",
+  "titleSize": 64,
+  "width": 1920,
+  "height": 1080,
+  "msgBoxColor": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "msgBoxOpacity": 70,
+  "fontSize": 36,
+  "font": null,
+  "fontName": "garamond",
+  "fontColor": [
+    196.0,
+    196.0,
+    196.0
+  ],
+  "speakerFontSize": 48,
+  "speakerFont": null,
+  "speakerfontName": "garamond",
+  "speakerFontColor": [
+    0.20548102,
+    0.91140765,
+    0.70348036
+  ],
+  "choiceFontSize": 32,
+  "choiceFont": null,
+  "choiceFontName": "garamond",
+  "choiceFontColor": [
+    0.7838192,
+    0.0,
+    0.0
+  ],
+  "choiceBg": [
+    0.20244953,
+    0.20244953,
+    0.20244953
+  ],
+  "choiceOpacity": 70
+}

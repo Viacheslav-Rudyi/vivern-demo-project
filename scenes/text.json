@@ -1,0 +1,309 @@
+{
+  "22": {
+    "next": {
+      "next": 23
+    },
+    "properties": {
+      "properties": {
+        "Target Y": 1.0,
+        "Target X": 0.8,
+        "Duration": 2.5,
+        "Repeat": 0.0
+      }
+    },
+    "sprite": {
+      "text": "Vivi"
+    },
+    "type": {
+      "text": "slide"
+    },
+    "id": {
+      "id": 22
+    }
+  },
+  "26": {
+    "speaker": {
+      "text": ""
+    },
+    "next": {
+      "next": 30
+    },
+    "text": {
+      "dialogue": [
+        "Кожен з цих варіантів може вести до однієї або іншої гілки в історії новели",
+        "Таким чином можна зробити безліч сюжетних гілок зі своїми подіями",
+        "З іншими можливостями ViverN ви можете ознайомитися, обравши з цього меню:"
+      ]
+    },
+    "type": {
+      "text": "dialogue"
+    },
+    "id": {
+      "id": 26
+    }
+  },
+  "19": {
+    "expression": {
+      "text": ""
+    },
+    "sprite": {
+      "text": "Vivi"
+    },
+    "next": {
+      "next": 20
+    },
+    "id": {
+      "id": 19
+    },
+    "type": {
+      "text": "show character"
+    },
+    "extension": {
+      "text": ".png"
+    },
+    "configure": {
+      "flag": false
+    }
+  },
+  "30": {
+    "type": {
+      "text": "choice"
+    },
+    "next": {
+      "next": null
+    },
+    "destinations": {
+      "destination": [
+        32,
+        33,
+        31,
+        65
+      ]
+    },
+    "choices": {
+      "choice": [
+        "Звуки та музика",
+        "Графіка",
+        "На початок",
+        "Вийти"
+      ]
+    },
+    "id": {
+      "id": 30
+    }
+  },
+  "0": {
+    "next": {
+      "next": 17
+    },
+    "id": {
+      "id": 0
+    },
+    "type": {
+      "text": "root"
+    }
+  },
+  "23": {
+    "type": {
+      "text": "wait"
+    },
+    "id": {
+      "id": 23
+    },
+    "next": {
+      "next": null
+    }
+  },
+  "32": {
+    "id": {
+      "id": 32
+    },
+    "next": {
+      "next": null
+    },
+    "type": {
+      "text": "switch scene"
+    },
+    "scene": {
+      "text": "sound"
+    }
+  },
+  "20": {
+    "next": {
+      "next": 21
+    },
+    "type": {
+      "text": "wait"
+    },
+    "id": {
+      "id": 20
+    }
+  },
+  "27": {
+    "next": {
+      "next": 19
+    },
+    "id": {
+      "id": 27
+    },
+    "type": {
+      "text": "hide messagebox"
+    }
+  },
+  "24": {
+    "id": {
+      "id": 24
+    },
+    "type": {
+      "text": "dialogue"
+    },
+    "text": {
+      "dialogue": [
+        "Діалоги не є лінійними",
+        "За потреби ви можете додати розгалуження:"
+      ]
+    },
+    "next": {
+      "next": 25
+    },
+    "speaker": {
+      "text": ""
+    }
+  },
+  "31": {
+    "id": {
+      "id": 31
+    },
+    "next": {
+      "next": null
+    },
+    "type": {
+      "text": "switch scene"
+    },
+    "scene": {
+      "text": "text"
+    }
+  },
+  "33": {
+    "type": {
+      "text": "switch scene"
+    },
+    "scene": {
+      "text": "graphics"
+    },
+    "id": {
+      "id": 33
+    },
+    "next": {
+      "next": null
+    }
+  },
+  "21": {
+    "type": {
+      "text": "dialogue"
+    },
+    "speaker": {
+      "text": "ViVi"
+    },
+    "text": {
+      "dialogue": [
+        "Наступним є відображення персонажів на екрані",
+        "Детальніше з графічною складовою ви зможете ознайомитися пізніше"
+      ]
+    },
+    "id": {
+      "id": 21
+    },
+    "next": {
+      "next": 29
+    }
+  },
+  "29": {
+    "type": {
+      "text": "hide messagebox"
+    },
+    "next": {
+      "next": 24
+    },
+    "id": {
+      "id": 29
+    }
+  },
+  "18": {
+    "id": {
+      "id": 18
+    },
+    "next": {
+      "next": 27
+    },
+    "speaker": {
+      "text": ""
+    },
+    "type": {
+      "text": "dialogue"
+    },
+    "text": {
+      "dialogue": [
+        "Ласкаво просимо до ViVerN",
+        "Ця новела є екскурсією можливостями компілятора сценаріїів",
+        "По-перше: ви вже побачили те, як відображаються діалоги"
+      ]
+    }
+  },
+  "25": {
+    "destinations": {
+      "destination": [
+        26,
+        26,
+        26,
+        26
+      ]
+    },
+    "type": {
+      "text": "choice"
+    },
+    "choices": {
+      "choice": [
+        "Опцій",
+        "Може",
+        "Бути",
+        "Багато"
+      ]
+    },
+    "next": {
+      "next": null
+    },
+    "id": {
+      "id": 25
+    }
+  },
+  "17": {
+    "color": {
+      "rgb": [
+        0.12048024,
+        0.031543914,
+        0.06259075
+      ]
+    },
+    "type": {
+      "text": "set background color"
+    },
+    "id": {
+      "id": 17
+    },
+    "next": {
+      "next": 18
+    }
+  },
+  "65": {
+    "next": {
+      "next": null
+    },
+    "id": {
+      "id": 65
+    },
+    "type": {
+      "text": "hide messagebox"
+    }
+  }
+}

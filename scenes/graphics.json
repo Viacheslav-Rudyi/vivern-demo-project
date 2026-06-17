@@ -1,0 +1,751 @@
+{
+  "40": {
+    "speaker": {
+      "text": "ViVi"
+    },
+    "type": {
+      "text": "dialogue"
+    },
+    "text": {
+      "dialogue": [
+        "Графічні компоненти поділяються на дві складові:",
+        "1. Задній фон\n2. Персонажі",
+        "Задній фон завжди один: це може бути суцільний колір або довільне зображення. \nФон завжди займає усе полотно і знаходиться на нижньому шарі"
+      ]
+    },
+    "id": {
+      "id": 40
+    },
+    "next": {
+      "next": 46
+    }
+  },
+  "55": {
+    "type": {
+      "text": "show character"
+    },
+    "id": {
+      "id": 55
+    },
+    "extension": {
+      "text": ".png"
+    },
+    "expression": {
+      "text": "blood"
+    },
+    "next": {
+      "next": 57
+    },
+    "configure": {
+      "flag": false
+    },
+    "sprite": {
+      "text": "snake"
+    }
+  },
+  "59": {
+    "sprite": {
+      "text": "Vivi"
+    },
+    "next": {
+      "next": 44
+    },
+    "id": {
+      "id": 59
+    },
+    "type": {
+      "text": "hide character"
+    }
+  },
+  "69": {
+    "properties": {
+      "properties": {
+        "opacity": 100.0,
+        "x": 0.2,
+        "y": 1.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "layer": 1.0
+      }
+    },
+    "sprite": {
+      "text": "cat"
+    },
+    "next": {
+      "next": 70
+    },
+    "extension": {
+      "text": ".png"
+    },
+    "expression": {
+      "text": ""
+    },
+    "configure": {
+      "flag": true
+    },
+    "type": {
+      "text": "show character"
+    },
+    "id": {
+      "id": 69
+    }
+  },
+  "44": {
+    "extension": {
+      "text": ".png"
+    },
+    "type": {
+      "text": "set background"
+    },
+    "sprite": {
+      "text": "cave"
+    },
+    "id": {
+      "id": 44
+    },
+    "next": {
+      "next": 45
+    }
+  },
+  "78": {
+    "type": {
+      "text": "clear effects"
+    },
+    "next": {
+      "next": 80
+    },
+    "sprite": {
+      "text": "cat"
+    },
+    "properties": {
+      "properties": {}
+    },
+    "id": {
+      "id": 78
+    }
+  },
+  "57": {
+    "text": {
+      "dialogue": [
+        "А ще їх можна анімувати:"
+      ]
+    },
+    "speaker": {
+      "text": ""
+    },
+    "next": {
+      "next": 58
+    },
+    "id": {
+      "id": 57
+    },
+    "type": {
+      "text": "dialogue"
+    }
+  },
+  "46": {
+    "id": {
+      "id": 46
+    },
+    "next": {
+      "next": 59
+    },
+    "type": {
+      "text": "hide messagebox"
+    }
+  },
+  "51": {
+    "id": {
+      "id": 51
+    },
+    "next": {
+      "next": 52
+    },
+    "type": {
+      "text": "wait"
+    }
+  },
+  "79": {
+    "next": {
+      "next": 61
+    },
+    "id": {
+      "id": 79
+    },
+    "type": {
+      "text": "wait"
+    }
+  },
+  "73": {
+    "type": {
+      "text": "breathe"
+    },
+    "next": {
+      "next": 75
+    },
+    "id": {
+      "id": 73
+    },
+    "sprite": {
+      "text": "cat"
+    },
+    "properties": {
+      "properties": {
+        "Duration": 3.0,
+        "Final Y": 1.4,
+        "Repeat": 1.0,
+        "Final X": 1.4
+      }
+    }
+  },
+  "53": {
+    "type": {
+      "text": "show character"
+    },
+    "sprite": {
+      "text": "Vivi"
+    },
+    "expression": {
+      "text": ""
+    },
+    "id": {
+      "id": 53
+    },
+    "configure": {
+      "flag": true
+    },
+    "next": {
+      "next": 54
+    },
+    "properties": {
+      "properties": {
+        "layer": 1.0,
+        "y": 1.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "x": 0.15,
+        "opacity": 100.0
+      }
+    },
+    "extension": {
+      "text": ".png"
+    }
+  },
+  "58": {
+    "id": {
+      "id": 58
+    },
+    "type": {
+      "text": "slide"
+    },
+    "next": {
+      "next": 60
+    },
+    "sprite": {
+      "text": "Vivi"
+    },
+    "properties": {
+      "properties": {
+        "Target X": 0.9,
+        "Target Y": 1.0,
+        "Duration": 2.0,
+        "Repeat": 0.0
+      }
+    }
+  },
+  "75": {
+    "id": {
+      "id": 75
+    },
+    "next": {
+      "next": 74
+    },
+    "type": {
+      "text": "wait for"
+    },
+    "timeout": {
+      "float": 3.0
+    }
+  },
+  "71": {
+    "next": {
+      "next": 72
+    },
+    "type": {
+      "text": "slide"
+    },
+    "id": {
+      "id": 71
+    },
+    "sprite": {
+      "text": "ferris"
+    },
+    "properties": {
+      "properties": {
+        "Repeat": 1.0,
+        "Target X": 0.5,
+        "Target Y": 0.1,
+        "Duration": 2.5
+      }
+    }
+  },
+  "70": {
+    "expression": {
+      "text": ""
+    },
+    "extension": {
+      "text": ".png"
+    },
+    "properties": {
+      "properties": {
+        "x": 0.8,
+        "layer": 1.0,
+        "scaleX": 100.0,
+        "opacity": 100.0,
+        "y": 1.0,
+        "scaleY": 100.0
+      }
+    },
+    "type": {
+      "text": "show character"
+    },
+    "sprite": {
+      "text": "snake"
+    },
+    "configure": {
+      "flag": true
+    },
+    "id": {
+      "id": 70
+    },
+    "next": {
+      "next": 71
+    }
+  },
+  "47": {
+    "next": {
+      "next": 48
+    },
+    "extension": {
+      "text": ".png"
+    },
+    "sprite": {
+      "text": "stone"
+    },
+    "type": {
+      "text": "set background"
+    },
+    "id": {
+      "id": 47
+    }
+  },
+  "67": {
+    "type": {
+      "text": "dialogue"
+    },
+    "speaker": {
+      "text": ""
+    },
+    "next": {
+      "next": 68
+    },
+    "id": {
+      "id": 67
+    },
+    "text": {
+      "dialogue": [
+        "У ViVerN доступні такі візуальні ефекти: \"дихання\", переміщення та згасання"
+      ]
+    }
+  },
+  "49": {
+    "sprite": {
+      "text": "sky"
+    },
+    "id": {
+      "id": 49
+    },
+    "type": {
+      "text": "set background"
+    },
+    "extension": {
+      "text": ".png"
+    },
+    "next": {
+      "next": 50
+    }
+  },
+  "50": {
+    "next": {
+      "next": 51
+    },
+    "type": {
+      "text": "wait"
+    },
+    "id": {
+      "id": 50
+    }
+  },
+  "38": {
+    "next": {
+      "next": 39
+    },
+    "color": {
+      "rgb": [
+        0.119538434,
+        0.03189603,
+        0.063010044
+      ]
+    },
+    "id": {
+      "id": 38
+    },
+    "type": {
+      "text": "set background color"
+    }
+  },
+  "48": {
+    "next": {
+      "next": 49
+    },
+    "type": {
+      "text": "wait"
+    },
+    "id": {
+      "id": 48
+    }
+  },
+  "52": {
+    "next": {
+      "next": 53
+    },
+    "id": {
+      "id": 52
+    },
+    "type": {
+      "text": "dialogue"
+    },
+    "speaker": {
+      "text": "ViVi"
+    },
+    "text": {
+      "dialogue": [
+        "Персонажів, натомість, на екрані може бути декілька одночасно"
+      ]
+    }
+  },
+  "63": {
+    "type": {
+      "text": "switch scene"
+    },
+    "scene": {
+      "text": "graphics"
+    },
+    "next": {
+      "next": null
+    },
+    "id": {
+      "id": 63
+    }
+  },
+  "0": {
+    "type": {
+      "text": "root"
+    },
+    "next": {
+      "next": 38
+    },
+    "id": {
+      "id": 0
+    }
+  },
+  "72": {
+    "type": {
+      "text": "pulse"
+    },
+    "next": {
+      "next": 73
+    },
+    "id": {
+      "id": 72
+    },
+    "properties": {
+      "properties": {
+        "Alpha": 0.1,
+        "Duration": 1.5,
+        "Repeat": 1.0
+      }
+    },
+    "sprite": {
+      "text": "snake"
+    }
+  },
+  "39": {
+    "next": {
+      "next": 40
+    },
+    "expression": {
+      "text": ""
+    },
+    "configure": {
+      "flag": true
+    },
+    "extension": {
+      "text": ".png"
+    },
+    "id": {
+      "id": 39
+    },
+    "sprite": {
+      "text": "Vivi"
+    },
+    "properties": {
+      "properties": {
+        "scaleY": 100.0,
+        "scaleX": 100.0,
+        "layer": 1.0,
+        "opacity": 100.0,
+        "x": 0.5,
+        "y": 1.0
+      }
+    },
+    "type": {
+      "text": "show character"
+    }
+  },
+  "74": {
+    "next": {
+      "next": 76
+    },
+    "id": {
+      "id": 74
+    },
+    "type": {
+      "text": "wait"
+    }
+  },
+  "56": {
+    "text": {
+      "dialogue": [
+        "Крім  того, їм можна задати декілька виразів/емоцій та змінювати їх:"
+      ]
+    },
+    "next": {
+      "next": 55
+    },
+    "id": {
+      "id": 56
+    },
+    "type": {
+      "text": "dialogue"
+    },
+    "speaker": {
+      "text": "ViVi"
+    }
+  },
+  "77": {
+    "type": {
+      "text": "clear effects"
+    },
+    "id": {
+      "id": 77
+    },
+    "next": {
+      "next": 78
+    },
+    "sprite": {
+      "text": "snake"
+    },
+    "properties": {
+      "properties": {}
+    }
+  },
+  "62": {
+    "next": {
+      "next": null
+    },
+    "scene": {
+      "text": "sound"
+    },
+    "type": {
+      "text": "switch scene"
+    },
+    "id": {
+      "id": 62
+    }
+  },
+  "66": {
+    "id": {
+      "id": 66
+    },
+    "next": {
+      "next": 67
+    },
+    "type": {
+      "text": "clear"
+    }
+  },
+  "60": {
+    "next": {
+      "next": 66
+    },
+    "type": {
+      "text": "wait"
+    },
+    "id": {
+      "id": 60
+    }
+  },
+  "76": {
+    "sprite": {
+      "text": "ferris"
+    },
+    "type": {
+      "text": "clear effects"
+    },
+    "next": {
+      "next": 77
+    },
+    "id": {
+      "id": 76
+    },
+    "properties": {
+      "properties": {}
+    }
+  },
+  "54": {
+    "configure": {
+      "flag": true
+    },
+    "type": {
+      "text": "show character"
+    },
+    "expression": {
+      "text": ""
+    },
+    "sprite": {
+      "text": "snake"
+    },
+    "next": {
+      "next": 56
+    },
+    "properties": {
+      "properties": {
+        "x": 0.5,
+        "opacity": 100.0,
+        "layer": 1.0,
+        "y": 0.7,
+        "scaleX": 100.0,
+        "scaleY": 100.0
+      }
+    },
+    "extension": {
+      "text": ".png"
+    },
+    "id": {
+      "id": 54
+    }
+  },
+  "68": {
+    "id": {
+      "id": 68
+    },
+    "type": {
+      "text": "show character"
+    },
+    "properties": {
+      "properties": {
+        "y": 1.0,
+        "x": 0.5,
+        "opacity": 100.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "layer": 1.0
+      }
+    },
+    "sprite": {
+      "text": "ferris"
+    },
+    "configure": {
+      "flag": true
+    },
+    "next": {
+      "next": 69
+    },
+    "extension": {
+      "text": ".png"
+    },
+    "expression": {
+      "text": ""
+    }
+  },
+  "64": {
+    "scene": {
+      "text": "text"
+    },
+    "next": {
+      "next": null
+    },
+    "id": {
+      "id": 64
+    },
+    "type": {
+      "text": "switch scene"
+    }
+  },
+  "80": {
+    "next": {
+      "next": 79
+    },
+    "type": {
+      "text": "dialogue"
+    },
+    "text": {
+      "dialogue": [
+        "P.S. Краба звати Феріс. Це маскот мови програмування Rust"
+      ]
+    },
+    "speaker": {
+      "text": ""
+    },
+    "id": {
+      "id": 80
+    }
+  },
+  "45": {
+    "type": {
+      "text": "wait"
+    },
+    "next": {
+      "next": 47
+    },
+    "id": {
+      "id": 45
+    }
+  },
+  "61": {
+    "destinations": {
+      "destination": [
+        62,
+        63,
+        64
+      ]
+    },
+    "next": {
+      "next": null
+    },
+    "choices": {
+      "choice": [
+        "Звуки",
+        "Графіка",
+        "Текст"
+      ]
+    },
+    "id": {
+      "id": 61
+    },
+    "type": {
+      "text": "choice"
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "97": {
+    "next": {
+      "next": 98
+    },
+    "id": {
+      "id": 97
+    },
+    "type": {
+      "text": "wait"
+    }
+  },
+  "87": {
+    "speaker": {
+      "text": "ViVi"
+    },
+    "type": {
+      "text": "dialogue"
+    },
+    "next": {
+      "next": 88
+    },
+    "id": {
+      "id": 87
+    },
+    "text": {
+      "dialogue": [
+        "Фонова музика зациклюється. За потреби її можна зупинити, продовжити або поміняти доріжку",
+        "Звукові ефекти відтворюются один раз за використання відповідного вузла"
+      ]
+    }
+  },
+  "89": {
+    "type": {
+      "text": "wait"
+    },
+    "next": {
+      "next": 91
+    },
+    "id": {
+      "id": 89
+    }
+  },
+  "92": {
+    "next": {
+      "next": 93
+    },
+    "id": {
+      "id": 92
+    },
+    "type": {
+      "text": "wait"
+    }
+  },
+  "85": {
+    "text": {
+      "dialogue": [
+        "Звуковий супровід поділяється на музику та звукові ефекти"
+      ]
+    },
+    "speaker": {
+      "text": "ViVi"
+    },
+    "next": {
+      "next": 86
+    },
+    "type": {
+      "text": "dialogue"
+    },
+    "id": {
+      "id": 85
+    }
+  },
+  "82": {
+    "next": {
+      "next": 84
+    },
+    "id": {
+      "id": 82
+    },
+    "type": {
+      "text": "wait"
+    }
+  },
+  "100": {
+    "scene": {
+      "text": "graphics"
+    },
+    "next": {
+      "next": null
+    },
+    "id": {
+      "id": 100
+    },
+    "type": {
+      "text": "switch scene"
+    }
+  },
+  "0": {
+    "type": {
+      "text": "root"
+    },
+    "next": {
+      "next": 81
+    },
+    "id": {
+      "id": 0
+    }
+  },
+  "98": {
+    "choices": {
+      "choice": [
+        "Звуки",
+        "Графіка",
+        "Текст"
+      ]
+    },
+    "type": {
+      "text": "choice"
+    },
+    "next": {
+      "next": null
+    },
+    "id": {
+      "id": 98
+    },
+    "destinations": {
+      "destination": [
+        99,
+        100,
+        101
+      ]
+    }
+  },
+  "88": {
+    "id": {
+      "id": 88
+    },
+    "type": {
+      "text": "play sfx"
+    },
+    "volume": {
+      "float": 1.0
+    },
+    "next": {
+      "next": 89
+    },
+    "sfx": {
+      "text": "sfx"
+    },
+    "extension": {
+      "text": ".mp3"
+    }
+  },
+  "84": {
+    "extension": {
+      "text": ".png"
+    },
+    "type": {
+      "text": "show character"
+    },
+    "next": {
+      "next": 85
+    },
+    "id": {
+      "id": 84
+    },
+    "configure": {
+      "flag": false
+    },
+    "expression": {
+      "text": ""
+    },
+    "sprite": {
+      "text": "Vivi"
+    }
+  },
+  "101": {
+    "id": {
+      "id": 101
+    },
+    "scene": {
+      "text": "text"
+    },
+    "type": {
+      "text": "switch scene"
+    },
+    "next": {
+      "next": null
+    }
+  },
+  "93": {
+    "next": {
+      "next": 94
+    },
+    "id": {
+      "id": 93
+    },
+    "extension": {
+      "text": ".mp3"
+    },
+    "sfx": {
+      "text": "shoot"
+    },
+    "volume": {
+      "float": 1.0
+    },
+    "type": {
+      "text": "play sfx"
+    }
+  },
+  "95": {
+    "extension": {
+      "text": ".mp3"
+    },
+    "type": {
+      "text": "play music"
+    },
+    "id": {
+      "id": 95
+    },
+    "sfx": {
+      "text": "samurai"
+    },
+    "volume": {
+      "float": 1.0
+    },
+    "next": {
+      "next": 97
+    }
+  },
+  "99": {
+    "type": {
+      "text": "switch scene"
+    },
+    "id": {
+      "id": 99
+    },
+    "scene": {
+      "text": "sound"
+    },
+    "next": {
+      "next": null
+    }
+  },
+  "91": {
+    "next": {
+      "next": 92
+    },
+    "sfx": {
+      "id": 0
+    },
+    "id": {
+      "id": 91
+    },
+    "type": {
+      "text": "stop music"
+    }
+  },
+  "81": {
+    "type": {
+      "text": "set background color"
+    },
+    "id": {
+      "id": 81
+    },
+    "color": {
+      "rgb": [
+        0.119538434,
+        0.03189603,
+        0.063010044
+      ]
+    },
+    "next": {
+      "next": 82
+    }
+  },
+  "94": {
+    "type": {
+      "text": "wait for"
+    },
+    "next": {
+      "next": 95
+    },
+    "id": {
+      "id": 94
+    },
+    "timeout": {
+      "float": 2.0
+    }
+  },
+  "86": {
+    "next": {
+      "next": 87
+    },
+    "extension": {
+      "text": ".mp3"
+    },
+    "sfx": {
+      "text": "samurai"
+    },
+    "type": {
+      "text": "play music"
+    },
+    "id": {
+      "id": 86
+    },
+    "volume": {
+      "float": 1.0
+    }
+  }
+}
